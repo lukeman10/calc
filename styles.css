@@ -1,0 +1,79 @@
+.calc {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: black;
+    width: 300px; /* or whatever fits your layout */
+    padding: 10px;
+    gap: 10px; /* adds clean spacing between items */
+    justify-content: center; /* centers items nicely */
+}
+
+.num {
+    flex: 1 1 calc(25% - 10px); /* 4 per row */
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    font-size: 1.2em;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.op {
+    flex: 1 1 calc(25% - 10px); /* 4 per row */
+    background-color: rgb(126, 128, 0);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    font-size: 1.2em;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.equals {
+    flex: 1 1 calc(25% - 10px); /* 4 per row */
+    background-color: rgb(126, 128, 0);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    font-size: 1.2em;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.other {
+    flex: 1 1 calc(25% - 10px); /* 4 per row */
+    background-color: rgb(128, 58, 0);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    font-size: 1.2em;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.screen {
+    flex: 1 1 100%;
+    background-color: #333333;
+    color: #00ff90;
+    text-align: right;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 2em;
+    font-family: 'Courier New', monospace;
+    box-sizing: border-box;
+    letter-spacing: 1px;
+    height: 2em;
+}
+
+
+
+
+#clear.active {
+  background-color: #550c0c;   /* red-ish */
+  color: white;
+}
